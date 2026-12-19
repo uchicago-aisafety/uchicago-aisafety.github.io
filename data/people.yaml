@@ -1,0 +1,19 @@
+# Faculty are listed in the order given here (alphabetical by last name).
+# Photos live in assets/images/people/<id>.(jpg|png|webp).
+faculty:
+  - id: james_evans
+    name: James Evans
+    homepage: https://sociology.uchicago.edu/directory/james-evans
+    title: Sociology & Data Science
+  - id: daniel_holz
+    name: Daniel Holz
+    homepage: https://holzlab.uchicago.edu/
+    title: Physics, Astronomy & Astrophysics
+  - id: chenhao_tan
+    name: Chenhao Tan
+    homepage: https://chenhaot.com/
+    title: Computer Science & Data Science
+  - id: victor_veitch
+    name: Victor Veitch
+    homepage: https://victorveitch.com/
+    title: Statistics & Data Science

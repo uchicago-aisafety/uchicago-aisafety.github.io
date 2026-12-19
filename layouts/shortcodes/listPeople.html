@@ -1,0 +1,10 @@
+{{ $people := site.Data.people }}
+{{ $groupNameDisplay := dict "faculty" "Faculty" }}
+{{ range $groupName := slice "faculty" }}
+  {{ $group := index $people $groupName }}
+  {{ if $group }}
+  <div class="people__group">
+    {{ range $group }}{{ partial "person.html" . }}{{ end }}
+  </div>
+  {{ end }}
+{{ end }}

@@ -1,0 +1,44 @@
+{{ define "main" }}
+<div class="hero">
+  <h1 class="hero__title">{{ site.Title }}</h1>
+  {{ with .Params.tagline }}<p class="hero__tagline">{{ . }}</p>{{ end }}
+</div>
+
+<div class="home__intro">
+  {{ .Content }}
+</div>
+
+{{ with .Params.areas }}
+<h2>What we work on</h2>
+<div class="areas">
+  {{ range . }}
+  <div class="area">
+    <h3 class="area__title">{{ .title }}</h3>
+    <p class="area__text">{{ .text }}</p>
+  </div>
+  {{ end }}
+</div>
+{{ end }}
+
+<h2>Faculty</h2>
+<div class="home__faculty">
+  {{ range $p := site.Data.people.faculty }}
+    {{ $image := resources.GetMatch (print "images/people/" .id ".*") }}
+    <a class="home__person" href="{{ "/faculty/" | relURL }}">
+      {{ with $image }}{{ $thumb := .Fill "200x200 Center q85" }}<img src="{{ $thumb.RelPermalink }}" alt="{{ $p.name }}">{{ end }}
+      <span>{{ .name }}</span>
+    </a>
+  {{ end }}
+</div>
+
+<div class="home__links">
+  <a class="home__link" href="{{ "/groups/" | relURL }}">
+    <span class="home__link-title">Groups &rarr;</span>
+    <span class="home__link-text">{{ delimit (apply site.Data.groups.groups "index" "." "name") ", " }}</span>
+  </a>
+  <a class="home__link" href="{{ "/organizations/" | relURL }}">
+    <span class="home__link-title">Student Organizations &rarr;</span>
+    <span class="home__link-text">{{ delimit (apply site.Data.groups.organizations "index" "." "name") ", " }}</span>
+  </a>
+</div>
+{{ end }}

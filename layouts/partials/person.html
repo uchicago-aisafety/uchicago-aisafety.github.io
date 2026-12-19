@@ -1,0 +1,15 @@
+<div class="person">
+  {{ $image := resources.GetMatch (print "images/people/" .id ".*") }}
+  {{ with $image }}
+    {{ $thumb := .Fill "400x400 Center q85" }}
+    <img class="person__image" src="{{ $thumb.RelPermalink }}" alt="{{ $.name }}">
+  {{ else }}
+    <div class="person__image person__image--empty"></div>
+  {{ end }}
+  {{ with .homepage }}
+    <a class="person__name" href="{{ . }}">{{ $.name }}</a>
+  {{ else }}
+    <span class="person__name">{{ .name }}</span>
+  {{ end }}
+  {{ with .title }}<div class="person__note">{{ . }}</div>{{ end }}
+</div>

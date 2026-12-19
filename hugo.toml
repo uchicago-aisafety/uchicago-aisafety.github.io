@@ -1,0 +1,27 @@
+title = "AI Safety @ UChicago"
+baseURL = "https://aisafety.uchicago.edu/"
+languageCode = "en-us"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+titleAbbr = "AI Safety"
+description = "AI safety research at the University of Chicago."
+footer = "University of Chicago"
+
+[[menu.main]]
+  name = "Faculty"
+  url = "/faculty/"
+  weight = 1
+
+[[menu.main]]
+  name = "Groups"
+  url = "/groups/"
+  weight = 2
+
+[[menu.main]]
+  name = "Student Organizations"
+  url = "/organizations/"
+  weight = 3
+
+[markup.goldmark.renderer]
+unsafe = true

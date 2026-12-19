@@ -1,0 +1,18 @@
+groups:
+  - name: Chicago Human+AI Lab (CHAI)
+    url: https://chicagohai.github.io/
+    lead: Chenhao Tan
+    description: Research on AI & scientific discovery, AI safety, and AI & democratic processes.
+  - name: Knowledge Lab
+    url: https://www.knowledgelab.org/
+    lead: James Evans
+    description: Research on how knowledge is produced, and how AI can be used to understand and accelerate science.
+  - name: XLab (Existential Risk Laboratory)
+    url: https://xrisk.uchicago.edu/
+    lead: Daniel Holz
+    description: Research and education on existential risks, including those from AI.
+
+organizations:
+  - name: AI Safety Group @ UChicago
+    url: https://uchicagoaisafety.com/
+    description: A student group, supported by XLab, that runs reading groups, research projects, and events on AI safety.

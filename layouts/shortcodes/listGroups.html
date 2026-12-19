@@ -1,0 +1,10 @@
+{{ $items := index site.Data.groups (.Get "key") }}
+<div class="group-list">
+  {{ range $items }}
+  <div class="group">
+    <a class="group__name" href="{{ .url }}">{{ .name }}</a>
+    {{ with .lead }}<div class="group__lead">Led by {{ . }}</div>{{ end }}
+    {{ with .description }}<p class="group__description">{{ . }}</p>{{ end }}
+  </div>
+  {{ end }}
+</div>
